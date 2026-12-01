@@ -9,6 +9,6 @@ Example of running Selenide tests on BrowserStack platform
 
 ## Prerequisites
 
-You need to have twp environment variables to run browsers on BrowserStack:
+You need to have two environment variables to run browsers on BrowserStack:
 * `BROWSERSTACK_USERNAME` and 
 * `BROWSERSTACK_ACCESS_KEY`
